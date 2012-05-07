@@ -1,1 +1,1 @@
-Welcome to the Unvanquished wiki!
+View the Unvanquished wiki here: http://unvanquished.net/wiki/index.php/Main_Page
